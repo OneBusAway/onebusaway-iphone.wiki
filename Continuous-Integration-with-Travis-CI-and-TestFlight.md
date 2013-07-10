@@ -1,4 +1,3 @@
-
 This page describes the process for configuring Travis CI to build the OneBusAway iPhone app with an Ad Hoc Distribution Certificate and private key then deploy the binary to beta testers via TestFlight.
 
 ## Integrate Travis CI with Github
@@ -38,7 +37,7 @@ Your Developer Identity is stored in a Keychain on your Mac.
 1. With both items selected, select File>Export items...
 1. In the Save As sheet,
     1. Save As: dist
-    1. Where: <local repository>/scripts/travis/
+    1. Where: {local repository}/scripts/travis/
     1. File Format: Personal Information Exchange (.p12)
     1. Select Save
     1. Password: Type a strong password
@@ -55,7 +54,7 @@ Your Developer Identity is stored in a Keychain on your Mac.
 1. Select Export at the bottom of the window
 1. In the Save As sheet,
     1. Save As: Keep default UUID as name, make a note of the name for later
-    2. Where: <local repository>/scripts/travis/profile/
+    2. Where: {local repository}/scripts/travis/profile/
     3. Select Save
 
 ## Configure build for Travis CI
@@ -88,10 +87,11 @@ Basic .travis.yml config:
 The TestFlight Upload API requires two tokens: team and app. The team token can be found on the [Edit Team Info](https://testflightapp.com/dashboard/team/edit/) page. The app token can be found on the [App Token Settings](https://testflightapp.com/dashboard/applications/695584/token/) page. Please keep these tokens private.
 
 1. Open Terminal
-1. cd to <local repository>
-1. Execute travis encrypt "KEY_PASSWORD=YOUR_KEY_PASSWORD" --add
-1. Execute travis encrypt "TEAM_TOKEN=TESTFLIGHT_TEAM_TOKEN" --add
-1. Execute travis encrypt "APP_TOKEN=TESTFLIGHT_APP_TOKEN" --add
+1. Execute: gem install travis
+1. cd to local repository
+1. Execute: travis encrypt "KEY_PASSWORD=YOUR_KEY_PASSWORD" --add
+1. Execute: travis encrypt "TEAM_TOKEN=TESTFLIGHT_TEAM_TOKEN" --add
+1. Execute: travis encrypt "APP_TOKEN=TESTFLIGHT_APP_TOKEN" --add
 
 ## Commit
 
