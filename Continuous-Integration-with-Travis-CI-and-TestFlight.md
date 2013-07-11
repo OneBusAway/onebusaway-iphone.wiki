@@ -21,9 +21,34 @@ Travis CI needs an Apple issued developer identity (which consists of a certific
 
 According to Apple's [Best Practices for Maintaining Certificates and Provisioning Profiles](http://developer.apple.com/library/ios/#documentation/IDEs/Conceptual/AppDistributionGuide/MaintainingCertificatesandProvisioningAssets/MaintainingCertificatesandProvisioningAssets.html), "you should protect your private key as you would an account password. If someone else has your private key, they may be able to impersonate you or might attempt to distribute an app that contains malicious code. Not only could that cause the app to be rejected, it could also mean your developer credentials could be revoked by Apple."
 
-When exporting your developer identity in the steps below, choose a randomly generated password using letters, numbers, and symbols with a high character count (>50) for better protection against brute-force attacks. Don't try to remember this password since it will only be used by Travis CI to decrypt the private key in the repository when building. In the steps below, the password will be encrypted and stored in .travis.yml. When Travis CI builds your app, add-key.sh will import your developer identity (using the encrypted password in .travis.yml) into a temporary keychain on the OS X VM running on Travis CI. After building is complete, remove-key.sh will remove and delete the keychain from the OS X VM.
+When exporting your developer identity in the steps below, choose a [randomly generated complex password](http://arstechnica.com/security/2013/07/how-elite-security-ninjas-choose-and-safeguard-their-passwords/) using lower and upper letters, numbers, and symbols with a high character count (~24) for better protection against brute-force attacks. Don't try to remember this password since it will only be used by Travis CI to decrypt the private key in the repository when building. In the steps below, the password will be encrypted and stored in .travis.yml. When Travis CI builds your app, [add-key.sh](https://github.com/neophit/onebusaway-iphone/blob/master/scripts/travis/add-key.sh) will import your developer identity (using the encrypted password in .travis.yml) into a temporary keychain on the OS X VM running on Travis CI. After building is complete, [remove-key.sh](https://github.com/neophit/onebusaway-iphone/blob/master/scripts/travis/remove-key.sh) will remove and delete the keychain from the OS X VM.
 
 If your certificate is comprimised or suspected to be comprimised, you can revoke it and request a new one in Xcode 5 or via your Apple [developer account certificate list](https://developer.apple.com/account/ios/certificate/certificateList.action).
+
+## Configure build for Travis CI
+
+Travis CI needs to know the Common Name of the distribution certificate and the provisioning profile UUID. These will be added to .travis.yml while exporting the certificate and provisioning profile, so keep the file handy.
+
+Basic .travis.yml config:
+
+	---
+	language: objective-c
+	before_script:
+	- ./scripts/travis/add-key.sh
+	after_script:
+	- ./scripts/travis/remove-key.sh
+	after_success:
+	- ./scripts/travis/testflight.sh
+	env:
+	  global:
+	  - APPNAME="OneBusAway"
+	  - 'CERT_NAME="CERT_COMMON_NAME"'
+	  - PROFILE_UUID=PROVISIONING_PROFILE_UUID
+
+1. Copy .travis.yml to the root of the repository
+1. Create subfolders in root of repository: scripts/travis/profile
+1. Copy scripts to scripts/travis: [add-key.sh](https://github.com/neophit/onebusaway-iphone/blob/master/scripts/travis/add-key.sh), [remove-key.sh](https://github.com/neophit/onebusaway-iphone/blob/master/scripts/travis/remove-key.sh), and [testflight.sh](https://github.com/neophit/onebusaway-iphone/blob/master/scripts/travis/testflight.sh).
+1. Copy certificate to scripts/travis: [Apple Worldwide Developer Relations Certification Authority](https://github.com/neophit/onebusaway-iphone/blob/master/scripts/travis/apple.cer)
 
 ### Export Developer Identity
 
@@ -43,7 +68,9 @@ Your Developer Identity is stored in a Keychain on your Mac.
     1. Password: Type a strong password
     1. Verify: Type password again
     1. Select OK
-1. Before closing Keychain Access, open the Distribution certificate and make note of the Common Name under Details. This will be used in the Travis CI config file.
+1. Before closing Keychain Access, open the Distribution certificate and copy the Common Name under Details.
+1. Modify .travis.yml
+    1. Replace CERT_COMMON_NAME with the Distribution certificate's Common Name
 
 ### Export Provisioning Profile
 
@@ -53,38 +80,15 @@ Your Developer Identity is stored in a Keychain on your Mac.
 1. Select the provisioning profile for the OneBusAway app
 1. Select Export at the bottom of the window
 1. In the Save As sheet,
-    1. Save As: Keep default UUID as name, make a note of the name for later
+    1. Save As: Keep default UUID as name. Copy the UUID so you can paste it in a step below.
     2. Where: {local repository}/scripts/travis/profile/
     3. Select Save
-
-## Configure build for Travis CI
-
-Travis CI needs to know the Common Name of the distribution certificate and the provisioning profile UUID.
-
-Basic .travis.yml config:
-
-	---
-	language: objective-c
-	before_script:
-	- ./scripts/travis/add-key.sh
-	after_script:
-	- ./scripts/travis/remove-key.sh
-	after_success:
-	- ./scripts/travis/testflight.sh
-	env:
-	  global:
-	  - APPNAME="OneBusAway"
-	  - 'CERT_NAME="CERT_COMMON_NAME"'
-	  - PROFILE_UUID=PROVISIONING_PROFILE_UUID
-
-1. Copy .travis.yml to the root of the repository
 1. Modify .travis.yml
-    1. Replace CERT_COMMON_NAME with the Distribution certificate's Common Name
-    1. Replace PROVISIONING_PROFILE_UUID with the provisioning profile UUID
+    1. Replace PROVISIONING_PROFILE_UUID with the copied UUID
 
 ### Add encrypted environment variables to .travis.yml
 
-The TestFlight Upload API requires two tokens: team and app. The team token can be found on the [Edit Team Info](https://testflightapp.com/dashboard/team/edit/) page. The app token can be found on the [App Token Settings](https://testflightapp.com/dashboard/applications/695584/token/) page. Please keep these tokens private.
+The TestFlight Upload API requires two tokens: team and app. The team token can be found on the [Edit Team Info](https://testflightapp.com/dashboard/team/edit/) page. The app token can be found on the [App Token Settings](https://testflightapp.com/dashboard/applications/695584/token/) page. Please keep these tokens private. If KEY_PASSWORD contains specials characters, you can enclose it in single quotes or escape the special characters with a single \ character.
 
 1. Open Terminal
 1. Execute: gem install travis
@@ -92,6 +96,8 @@ The TestFlight Upload API requires two tokens: team and app. The team token can 
 1. Execute: travis encrypt "KEY_PASSWORD=YOUR_KEY_PASSWORD" --add
 1. Execute: travis encrypt "TEAM_TOKEN=TESTFLIGHT_TEAM_TOKEN" --add
 1. Execute: travis encrypt "APP_TOKEN=TESTFLIGHT_APP_TOKEN" --add
+1. cd scripts/travis
+1. Make the scripts executable so they can run on Travis CI, execute: chmod a+x *.sh
 
 ## Commit
 
