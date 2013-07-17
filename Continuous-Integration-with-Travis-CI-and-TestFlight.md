@@ -88,14 +88,14 @@ Your Developer Identity is stored in a Keychain on your Mac.
 
 ### Add encrypted environment variables to .travis.yml
 
-The TestFlight Upload API requires two tokens: team and app. The team token can be found on the [Edit Team Info](https://testflightapp.com/dashboard/team/edit/) page. The app token can be found on the [App Token Settings](https://testflightapp.com/dashboard/applications/695584/token/) page. Please keep these tokens private. If KEY_PASSWORD contains specials characters, you can enclose it in single quotes or escape the special characters with a single \ character.
+The TestFlight Upload API requires two tokens: team and api. The team token can be found on the [Edit Team Info](https://testflightapp.com/dashboard/team/edit/) page. The api token can be found under Account Settings on the [Upload API](https://testflightapp.com/account/#api) page. Please keep these tokens private. If KEY_PASSWORD contains specials characters, you can enclose it in single quotes or escape the special characters with a single \ character.
 
 1. Open Terminal
 1. Execute: gem install travis
 1. cd to local repository
 1. Execute: travis encrypt "KEY_PASSWORD=YOUR_KEY_PASSWORD" --add
 1. Execute: travis encrypt "TEAM_TOKEN=TESTFLIGHT_TEAM_TOKEN" --add
-1. Execute: travis encrypt "APP_TOKEN=TESTFLIGHT_APP_TOKEN" --add
+1. Execute: travis encrypt "API_TOKEN=TESTFLIGHT_API_TOKEN" --add
 1. cd scripts/travis
 1. Make the scripts executable so they can run on Travis CI, execute: chmod a+x *.sh
 
