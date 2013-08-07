@@ -1,4 +1,4 @@
-There is some work underway to setup OBA with Test Flight, so that users without xcode and participate in testing pre-release builds. 
+There is some work underway to setup OBA with Test Flight , so that users without xcode and participate in testing pre-release builds. 
 
 ## In the meantime
 
@@ -13,3 +13,4 @@ Once you have this setup,
 * Clone the repo in your Mac
 * Open the `org.onebusaway.iphone.xcodeproj` project
 * Build and run with your development iPhone as the target
+
