@@ -1,0 +1,59 @@
+# Preconditions
+
+* Have one or more Bookmarks
+* Have one or more Recent Stops
+
+# Maps tab
+
+## Search
+
+- [ ] Search UI appears when tapping on the search box
+- [ ] Typing in a route number (say "10" in Puget Sound) produces sane-looking output.
+- [ ] Route search works
+- [ ] Address search works
+- [ ] Stop number search works
+- [ ] Vehicle ID search works for a unique vehicle ID
+- [ ] Vehicle ID search works for scenarios where the ID needs to be disambiguated
+- [ ] Bookmarks appear when you type in matching text, and you can open them
+- [ ] Recent stops appear when you type in matching text, and you can open them
+
+## Map
+
+- [ ] Bookmarks appear on the map with a different treatment than normal stops
+- [ ] Tapping on a stop produces a callout
+- [ ] Tapping on the callout displays the stop page
+
+### Map Table
+
+- [ ] A section entitled "bookmarks and recent stops" appears
+- [ ] Tapping on a bookmark shows the bookmark
+- [ ] Tapping on a recent stop shows the recent stop
+- [ ] Dragging around the map changes the contents shown in the map table (i.e it always shows content that is centered on your map's center coordinate)
+
+_(If an alert appears...)_
+
+- [ ] Tapping on an alert brings up a browser window with more information about the issue.
+- [ ] Swiping on the alert displays a 'hide' context button
+- [ ] Tapping the 'hide' context button hides the alert
+
+# Recent Stops Tab
+
+tk.
+
+# Bookmarks tab
+
+tk.
+
+# Info tab
+
+tk.
+
+# Second-Level UI
+
+## Stops page
+
+tk.
+
+## Vehicle Info page
+
+tk
