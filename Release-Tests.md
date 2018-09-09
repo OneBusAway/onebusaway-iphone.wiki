@@ -48,7 +48,7 @@ _(If an alert appears...)_
 
 # Bookmarks tab
 
-- [ ] The current region appears below the "Bookmarks" title
+- [ ] The current region name appears below the "Bookmarks" title in the navigation bar
 
 ## Groups
 
@@ -56,11 +56,22 @@ _(If an alert appears...)_
 - [ ] Tapping on the `+` displays an alert that allows you to create a new Bookmark Group
 - [ ] The `Today View Bookmarks` group cannot be deleted or renamed, but it can be rearranged.
 - [ ] All other Bookmark Groups can be renamed and deleted.
-- [ ] tk
 
 ## Bookmarks subtab
 
-- [ ] 
+- [ ] Tapping on the Sort button in the bottom right corner of the screen allows you to sort your bookmarks by group or by distance from your current location.
+- [ ] An informative message appears when no bookmarks have been added to this section.
+
+## Today View Subtab
+
+- [ ] An informative message appears when no bookmarks have been added to this section.
+
+## Editing Bookmarks
+
+- [ ] Tapping on the Edit button puts the Bookmarks tab into Edit mode and changes the 'Edit' button to a 'Done' button
+- [ ] Bookmarks can be rearranged, including moved between groups
+- [ ] Bookmarks can be deleted
+- [ ] Deleting the last bookmark from a group deletes that group, too.
 
 # Info tab
 
