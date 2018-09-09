@@ -48,6 +48,18 @@ _(If an alert appears...)_
 
 # Bookmarks tab
 
+- [ ] The current region appears below the "Bookmarks" title
+
+## Groups
+
+- [ ] Tapping on the Groups bar button item displays the Bookmark Groups modal controller
+- [ ] Tapping on the `+` displays an alert that allows you to create a new Bookmark Group
+- [ ] The `Today View Bookmarks` group cannot be deleted or renamed, but it can be rearranged.
+- [ ] All other Bookmark Groups can be renamed and deleted.
+- [ ] tk
+
+## Bookmarks subtab
+
 - [ ] 
 
 # Info tab
