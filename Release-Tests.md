@@ -22,9 +22,13 @@
 - [ ] Bookmarks appear on the map with a different treatment than normal stops
 - [ ] Tapping on a stop produces a callout
 - [ ] Tapping on the callout displays the stop page
+- [ ] Tapping on the map button on the hover bar displays a popover that lets you toggle map types
+- [ ] Tapping on the arrow button recenters the map location on the user's current location
+- [ ] Dragging around the map changes the contents shown in the map (i.e it always shows content that is centered on your map's center coordinate)
 
 ### Map Table
 
+- [ ] A little 'current forecast' view appears above the map table
 - [ ] A section entitled "bookmarks and recent stops" appears
 - [ ] Tapping on a bookmark shows the bookmark
 - [ ] Tapping on a recent stop shows the recent stop
@@ -38,11 +42,13 @@ _(If an alert appears...)_
 
 # Recent Stops Tab
 
-tk.
+- [ ] Tapping on a recent stop displays that stop
+- [ ] Swiping to delete a recent stop works
+- [ ] Tapping on the 'Delete All' button in the top right produces a confirmation dialog and deletes all recent stops after confirmation.
 
 # Bookmarks tab
 
-tk.
+- [ ] 
 
 # Info tab
 
