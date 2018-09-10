@@ -34,6 +34,12 @@
 - [ ] Tapping on a bookmark shows the bookmark
 - [ ] Tapping on a recent stop shows the recent stop
 - [ ] Dragging around the map changes the contents shown in the map table (i.e it always shows content that is centered on your map's center coordinate)
+- [ ] Shows a list of nearby stops
+- [ ] Includes a table item entitled "View All Nearby Stops" (or similar) that displays a list of all nearby stops.
+
+### Nearby Stops
+
+- [ ] Tapping on a nearby stop in the 'All Nearby Stops' view controller displays the stop
 
 _(If an alert appears...)_
 
@@ -91,8 +97,35 @@ _(If an alert appears...)_
 
 ## Stops page
 
+### Header
+
 - [ ] Pull to refresh works
 - [ ] The header at the top displays a map with the stop location visible, the stop name, and a list of routes.
+- [ ] The refresh button in the header works
+- [ ] The title displays the last time the stop info was refreshed
+
+### Add Bookmark
+
+- [ ] Tapping on 'Add Bookmark' on a stop page displays the Add Bookmark UI
+- [ ] tk
+
+### Filter
+
+- [ ] Tapping on 'Filter' on a stop page displays the Filter & Sort UI
+- [ ] When filtering is applied, a pair of tabs appear on the stop page that allow easy toggling between filtered and unfiltered routes
+- [ ] tk
+
+### Stops List
+
+- [ ] tk
+
+### Departure Cells
+
+- [ ] tk
+
+### More Options
+
+- [ ] tk
 
 ## Vehicle Info page
 
