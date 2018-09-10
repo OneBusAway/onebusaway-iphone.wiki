@@ -24,6 +24,7 @@
 - [ ] Tapping on the callout displays the stop page
 - [ ] Tapping on the map button on the hover bar displays a popover that lets you toggle map types
 - [ ] Tapping on the arrow button recenters the map location on the user's current location
+- [ ] Tapping on the map tab (in the tab bar) also recenters the map location on the user's current location
 - [ ] Dragging around the map changes the contents shown in the map (i.e it always shows content that is centered on your map's center coordinate)
 
 ### Map Table
@@ -66,6 +67,7 @@ _(If an alert appears...)_
 ## Today View Subtab
 
 - [ ] An informative message appears when no bookmarks have been added to this section.
+- [ ] Bookmarks that appear here also appear in the Today View widget.
 
 ## Editing Bookmarks
 
@@ -76,14 +78,26 @@ _(If an alert appears...)_
 
 # Info tab
 
-tk.
+- [ ] Looks OK.
+
+## Alerts
+
+- [ ] Populates successfully
+- [ ] Tapping on an item loads it in a web browser
+- [ ] Tapping on an item marks it as 'read'
+- [ ] 'Read' state is persistent across opening and closing the view controller
 
 # Second-Level UI
 
 ## Stops page
 
-tk.
+- [ ] Pull to refresh works
+- [ ] The header at the top displays a map with the stop location visible, the stop name, and a list of routes.
 
 ## Vehicle Info page
 
 tk
+
+## Today View Widget
+
+## Quick Actions (Force Touch Buttons)
