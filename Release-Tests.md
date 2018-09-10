@@ -49,6 +49,7 @@ _(If an alert appears...)_
 # Bookmarks tab
 
 - [ ] The current region name appears below the "Bookmarks" title in the navigation bar
+- [ ] Content automatically refreshes every 30 seconds, and updated departures are visually marked.
 
 ## Groups
 
