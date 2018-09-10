@@ -135,8 +135,18 @@ _(If an alert appears...)_
 
 ## Vehicle Info page
 
-tk
+- [ ] This UI appears and looks reasonably correct.
+
+_(TODO: expand on this section)_
 
 ## Today View Widget
 
+- [ ] This UI appears and looks reasonably correct.
+- [ ] All bookmarks that belong to the Today View Bookmark Group appear here.
+
+_(TODO: expand on this section)_
+
 ## Quick Actions (Force Touch Buttons)
+
+- [ ] This UI appears and looks reasonably correct.
+- [ ] All options work correctly.
