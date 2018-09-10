@@ -112,20 +112,26 @@ _(If an alert appears...)_
 ### Filter
 
 - [ ] Tapping on 'Filter' on a stop page displays the Filter & Sort UI
+- [ ] Deselecting a route (i.e. 'filtering') removes results for that route from this stop.
 - [ ] When filtering is applied, a pair of tabs appear on the stop page that allow easy toggling between filtered and unfiltered routes
-- [ ] tk
+- [ ] "Sort by Route" only affects this stop.
+- [ ] "Sort by Route" sorts each route by departure time
+- [ ] "Sort by Route" shows a walk indicator for each section.
 
 ### Stops List
 
-- [ ] tk
-
+- [ ] When no departures appear in the specified time frame, a label appears in the middle of the screen that says "No departures in the next {NN} minutes."
+- [ ] Tapping on "Load More Departures" loads 30 more minutes of departures and displays a new label that depicts the loaded timeframe.
+- [ ] A list of time-sorted departure appears on the page.
+ 
 ### Departure Cells
 
-- [ ] tk
-
-### More Options
-
-- [ ] tk
+- [ ] Tapping on a departure displays a vehicle info page.
+- [ ] When a departure's time is updated, it briefly flashes in yellow
+- [ ] A '...' button appears on the right side of each departure—tapping it pops up a list of options.
+- [ ] Adding a bookmark for a specific route toggles the first option in the more options list to "Remove Bookmark"
+- [ ] An alarm can be set, which causes a push notification to appear N minutes later.
+- [ ] "Share Trip Status" pops up an activity/sharing sheet that allows the user to share a trip-specific URL via Messages, Email, etc.
 
 ## Vehicle Info page
 
