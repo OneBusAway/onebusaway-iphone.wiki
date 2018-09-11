@@ -89,6 +89,7 @@ _(If an alert appears...)_
 - [ ] Bookmarks can be deleted by tapping on the red delete button while in Edit mode
 - [ ] Deleting the last bookmark from a group deletes that group, too.
 - [ ] Tapping on a bookmark while in Edit mode lets me rename the bookmark or change its group
+- [ ] Rearranging bookmarks should be disabled when bookmarks are sorted by proximity
 
 # Info tab
 
