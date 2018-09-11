@@ -79,8 +79,10 @@ _(If an alert appears...)_
 
 - [ ] Tapping on the Edit button puts the Bookmarks tab into Edit mode and changes the 'Edit' button to a 'Done' button
 - [ ] Bookmarks can be rearranged, including moved between groups
-- [ ] Bookmarks can be deleted
+- [ ] Bookmarks can be deleted by swiping
+- [ ] Bookmarks can be deleted by tapping on the red delete button while in Edit mode
 - [ ] Deleting the last bookmark from a group deletes that group, too.
+- [ ] Tapping on a bookmark while in Edit mode lets me rename the bookmark or change its group
 
 # Info tab
 
@@ -107,7 +109,9 @@ _(If an alert appears...)_
 ### Add Bookmark
 
 - [ ] Tapping on 'Add Bookmark' on a stop page displays the Add Bookmark UI
-- [ ] tk
+- [ ] The Add Bookmark UI looks good—text isn't weirdly cramped, margins look OK, etc.
+- [ ] I can create a new Bookmark Group from the Add Bookmark screen
+- [ ] I can choose a bookmark group from the Add Bookmark screen
 
 ### Filter
 
@@ -128,6 +132,7 @@ _(If an alert appears...)_
 
 - [ ] Tapping on a departure displays a vehicle info page.
 - [ ] When a departure's time is updated, it briefly flashes in yellow
+- [ ] The size of the yellow departure update box is only as big as the text it contains, as opposed to the size of its container. To put it another way, in CSS terms it should have an 'inline' display instead of 'block' display.
 - [ ] A '...' button appears on the right side of each departure—tapping it pops up a list of options.
 - [ ] Adding a bookmark for a specific route toggles the first option in the more options list to "Remove Bookmark"
 - [ ] An alarm can be set, which causes a push notification to appear N minutes later.
