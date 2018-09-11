@@ -3,6 +3,12 @@
 * Have one or more Bookmarks
 * Have one or more Recent Stops
 
+# First Launch
+
+- [ ] Welcome screen appears
+- [ ] Tapping the button at the bottom pops up a location permissions dialog
+- [ ] The map appears after the location permissions dialog is dismissed with a user location annotation view visible.
+
 # Maps tab
 
 ## Search
