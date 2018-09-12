@@ -176,3 +176,7 @@ _(TODO: expand on this section)_
 - [ ] Sanity check: Upgrade from App Store build
 - [ ] Sanity check: Upgrade from TestFlight build
 - [ ] Sanity check: Fresh install
+
+# Permissions
+
+- [ ] Sanity check: Don't grant permission for location
