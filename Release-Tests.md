@@ -162,3 +162,16 @@ _(TODO: expand on this section)_
 
 - [ ] This UI appears and looks reasonably correct.
 - [ ] All options work correctly.
+
+# Form Factors
+
+- [ ] Sanity check: iPhone SE
+- [ ] Sanity check: iPhone 8
+- [ ] Sanity check: iPhone X
+- [ ] Sanity check: iPad
+
+# Operating Systems
+
+- [ ] Sanity check: iOS 10
+- [ ] Sanity check: iOS 11
+- [ ] Sanity check: iOS 12
