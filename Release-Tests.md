@@ -37,6 +37,7 @@
 - [ ] Dragging around the map changes the contents shown in the map table (i.e it always shows content that is centered on your map's center coordinate)
 - [ ] Shows a list of nearby stops
 - [ ] Includes a table item entitled "View All Nearby Stops" (or similar) that displays a list of all nearby stops.
+- [ ] Appropriate 'you're offline' content appears in the map table when the user is not connected to the internet.
 
 ### Nearby Stops
 
