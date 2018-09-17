@@ -1,8 +1,16 @@
 # First Launch
 
+## Install from Scratch
+
 - [ ] Welcome screen appears
 - [ ] Tapping the button at the bottom pops up a location permissions dialog
 - [ ] The map appears after the location permissions dialog is dismissed with a user location annotation view visible.
+
+## Upgrade from Existing App Store Build
+
+- [ ] Recent stops still appear and work
+- [ ] Single route Bookmarks still appear and work
+- [ ] Full stop Bookmarks still appear and work
 
 # Maps tab
 
