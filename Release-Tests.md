@@ -12,6 +12,10 @@
 - [ ] Single route Bookmarks still appear and work
 - [ ] Full stop Bookmarks still appear and work
 
+## Permissions
+
+- [ ] Don't grant permission for location—make sure things seem reasonably sensible
+
 # Maps tab
 
 ## Search
@@ -179,13 +183,3 @@ _(TODO: expand on this section)_
 - [ ] Sanity check: iOS 10
 - [ ] Sanity check: iOS 11
 - [ ] Sanity check: iOS 12
-
-# Device States
-
-- [ ] Sanity check: Upgrade from App Store build
-- [ ] Sanity check: Upgrade from TestFlight build
-- [ ] Sanity check: Fresh install
-
-# Permissions
-
-- [ ] Sanity check: Don't grant permission for location
