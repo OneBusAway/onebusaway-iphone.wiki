@@ -163,6 +163,7 @@ _(TODO: expand on this section)_
 
 - [ ] This UI appears and looks reasonably correct.
 - [ ] All bookmarks that belong to the Today View Bookmark Group appear here.
+- [ ] Tapping on a Today View entry opens the corresponding stop within the iOS app
 
 _(TODO: expand on this section)_
 
